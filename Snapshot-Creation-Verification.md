@@ -86,3 +86,4 @@ If you encounter an error like `AccessDenied (Service: Amazon S3; Status Code: 4
 ### Related Links
 
 - [Elasticsearch S3 Repository Plugin Configuration Guide](https://www.elastic.co/guide/en/elasticsearch/plugins/7.10/repository-s3-client.html) ↗.
+- [Tutorial: Migrating to Amazon OpenSearch Service](https://docs.aws.amazon.com/opensearch-service/latest/developerguide/migration.html) ↗.
