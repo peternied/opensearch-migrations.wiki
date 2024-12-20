@@ -50,7 +50,7 @@ During a migration there is an opportunity change names and paths of index and d
     "JsonConditionalTransformerProvider": [
       {
         "JsonJMESPathPredicateProvider": {
-          "script": "name == 'a'"
+          "script": "name == '{{INDEX_ORIGINAL_NAME}}'"
         }
       },
       [
@@ -59,7 +59,7 @@ During a migration there is an opportunity change names and paths of index and d
             "script": {
               "operation": "modify-overwrite-beta",
               "spec": {
-                "name": "b"
+                "name": "{{INDEX_NEW_NAME}}"
               }
             }
           }
